@@ -5,7 +5,7 @@ A Streamlit app that estimates the likelihood a product order will be returned, 
 
 ## What it does
 
-You enter details about a customer, the product, and the transaction — age, location, category, brand, price, discount, rating, seller track record, delivery issues, and so on — and the app:
+You enter details about a customer, the product, and the transaction age, location, category, brand, price, discount, rating, seller track record, delivery issues, and so on and the app:
 
 - Calculates a returnability score (0–100%) using a rule-based scoring model
 - Classifies the risk as High / Moderate / Low and gives short, actionable insights for each band
