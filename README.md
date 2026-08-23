@@ -14,7 +14,7 @@ You enter details about a customer, the product, and the transaction age, locati
 
 ## How it works
 
-The score isn't a trained ML model — it's a transparent scoring function so every point added or subtracted is traceable to a specific input.
+The score isn't a trained ML model it's a transparent scoring function so every point added or subtracted is traceable to a specific input.
 
 **Base score by rating:**
 - Rating ≤ 1 → starts at 95 (very likely to return)
@@ -76,7 +76,7 @@ fill in the customer and product details, and click **Check Returnability**.
 
 ## Limitations
 
-- This is a rule-based heuristic, not a model trained on real return data — the weightings are illustrative, not statistically derived
+- This is a rule-based heuristic, not a model trained on real return data the weightings are illustrative, not statistically derived
 - The random noise term means the same inputs can produce slightly different scores between runs
 - Best used as a directional risk-screening tool, not a certified return-rate forecast
 
